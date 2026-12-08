@@ -27,8 +27,8 @@ A curated, developer-focused catalog of structured JSON APIs, zero-proxy **Apify
 | Platform / Vertical | Coverage | Key Capabilities | SDK / MCP / n8n |
 | :--- | :--- | :--- | :--- |
 | **TikTok & TikTok Shop API** ([Apify](https://apify.com/jistudio/tiktok-shop-scraper) · [RapidAPI](https://rapidapi.com/Techssss/api/tiktok-data-tiktok-shop-no-watermark-video)) | 43 endpoints · 22+ countries | No-watermark HD MP4, comments, Whisper VTT transcripts, TikTok Shop cart SKUs & SEA/US anchors | [`tiktok-shop-mcp`](https://github.com/jistudiodev/tiktok-shop-mcp) |
-| **YouTube Transcript & Downloader** ([Transcript](https://apify.com/jistudio/youtube-transcript-scraper) · [Downloader](https://apify.com/jistudio/youtube-video-downloader)) | Global YouTube (Cloud-IP safe) | Plaintext + timestamped JSON + `.SRT` captions + Top-5 Most-Replayed Heatmap peaks | [`youtube-transcript-mcp`](https://apify.com/jistudio/youtube-transcript-scraper) |
-| **Twitter (X) Real-Time Data** ([Apify](https://apify.com/jistudio/twitter-scraper) · [RapidAPI](https://rapidapi.com/Techssss/api/twitter-x-real-time-data-crypto-x-intel)) | Tweets, timelines, threads & trends | Zero-cookie tweet hydration, thread unrolling & batch lookup | [`solana-x-intel-sdk`](https://apify.com/jistudio/twitter-scraper) |
+| **YouTube Transcript & Downloader** ([Transcript](https://github.com/jistudiodev/youtube-transcript-mcp) · [Downloader](https://apify.com/jistudio/youtube-video-downloader)) | Global YouTube (Cloud-IP safe) | Plaintext + timestamped JSON + `.SRT` captions + Top-5 Most-Replayed Heatmap peaks | [`youtube-transcript-mcp`](https://github.com/jistudiodev/youtube-transcript-mcp) |
+| **Twitter (X) Real-Time Data** ([Apify](https://github.com/jistudiodev/solana-x-intel-sdk) · [RapidAPI](https://rapidapi.com/Techssss/api/twitter-x-real-time-data-crypto-x-intel)) | Tweets, timelines, threads & trends | Zero-cookie tweet hydration, thread unrolling & batch lookup | [`solana-x-intel-sdk`](https://github.com/jistudiodev/solana-x-intel-sdk) |
 
 ---
 
@@ -37,7 +37,7 @@ A curated, developer-focused catalog of structured JSON APIs, zero-proxy **Apify
 | Platform / Vertical | Coverage | Key Capabilities | Links |
 | :--- | :--- | :--- | :--- |
 | **Airbnb Listings & Prices** | Global stays | 48 fields: itemized pricing, room details, amenities & city comparisons | [Apify Actor](https://apify.com/jistudio/airbnb-listings-prices-scraper) |
-| **Skyscanner Flights** | Global multi-airline routes | Live one-way & round-trip fares, calendar & cabin classes | [`skyscanner-flights-sdk`](https://apify.com/jistudio/skyscanner-flights-scraper) · [Apify Actor](https://apify.com/jistudio/skyscanner-flights-scraper) |
+| **Skyscanner Flights** | Global multi-airline routes | Live one-way & round-trip fares, calendar & cabin classes | [`skyscanner-flights-sdk`](https://github.com/jistudiodev/skyscanner-flights-sdk) · [Apify Actor](https://github.com/jistudiodev/skyscanner-flights-sdk) |
 | **Apple App Store & Google Play ASO** | iOS & Android global | Reviews, rating histograms, Top Charts & ASO metadata (`$0.12/1K`) | [Apify Actor](https://apify.com/jistudio/appstore-google-play-reviews-aso) |
 | **B2B Buying Intent & SEC Form D / YC** | Global B2B / US startups | Multi-ATS jobs, DNS/tech stacks, SEC Form D & 6,400+ YC companies | [B2B Intent](https://apify.com/jistudio/b2b-buying-intent-scraper) · [SEC/YC](https://apify.com/jistudio/sec-form-d-yc-startup-funding) |
 | **Gov Tenders, Biotech FDA & Real Estate** | US/UK/EU/AU/SG | SAM.gov, TED, ClinicalTrials v2, OpenFDA, Redfin Deals & Off-Market Permits | [Apify Store](https://apify.com/jistudio) |
@@ -50,5 +50,5 @@ A curated, developer-focused catalog of structured JSON APIs, zero-proxy **Apify
 - **MCP Servers for Claude Desktop / Cursor**:
   - [`jistudiodev/shopee-mcp-server`](https://github.com/jistudiodev/shopee-mcp-server) — 8 Shopee markets (`stdio` JSON-RPC 2.0)
   - [`jistudiodev/tiktok-shop-mcp`](https://github.com/jistudiodev/tiktok-shop-mcp) — 43 TikTok & TikTok Shop endpoints (Remote MCP + SDKs)
-  - [`jistudiodev/youtube-transcript-mcp`](https://apify.com/jistudio/youtube-transcript-scraper) — YouTube transcripts, SRT & heatmap peaks (`stdio` JSON-RPC 2.0)
+  - [`jistudiodev/youtube-transcript-mcp`](https://github.com/jistudiodev/youtube-transcript-mcp) — YouTube transcripts, SRT & heatmap peaks (`stdio` JSON-RPC 2.0)
 - **Developer Docs Hub**: [https://github.com/jistudiodev](https://github.com/jistudiodev)
